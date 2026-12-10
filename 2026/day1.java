@@ -18,7 +18,7 @@ class Num{
 public class day1_pt1 {
     public static void main(String[] args) {
         ArrayList<Num> set = new ArrayList<>();
-
+        long total;
         try (Scanner sc = new Scanner(new File("input.txt"))) {
             while (sc.hasNext()) {
                 boolean found = false;
@@ -37,8 +37,8 @@ public class day1_pt1 {
             System.out.println(e);
         }
         System.out.println(Arrays.toString(set.toArray(new Num[0])));
-        long total = Integer.parseInt(set.get(0).num) * Integer.parseInt(set.get(1).num) * Integer.parseInt(set.get(2).num); // part 1
-        long total = Integer.parseInt(set.get(set.size()-1).num) * Integer.parseInt(set.get(set.size()-2).num) * Integer.parseInt(set.get(set.size()-3).num); // part 2
+        total = Integer.parseInt(set.get(0).num) * Integer.parseInt(set.get(1).num) * Integer.parseInt(set.get(2).num); // part 1
+        total = Integer.parseInt(set.get(set.size()-1).num) * Integer.parseInt(set.get(set.size()-2).num) * Integer.parseInt(set.get(set.size()-3).num); // part 2
         System.out.println("Total: " + total);
     }
 }
